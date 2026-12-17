@@ -1,5 +1,5 @@
 // sw.js — офлайн-кэш для тренажёра меню
-const CACHE_NAME = 'sushi-trainer-v4';
+const CACHE_NAME = 'sushi-trainer-v5';
 const CORE_ASSETS = [
   './',
   './index.html',
